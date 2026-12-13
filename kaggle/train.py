@@ -1,4 +1,4 @@
-import csv
+﻿import csv
 import json
 import os
 import random
@@ -17,7 +17,7 @@ SPLIT_SEED = 1941833258
 TRAIN_FRAC = 0.7
 TEST_FRAC = 0.2
 
-FIRST_RUN_EPOCHS = 20
+FIRST_RUN_EPOCHS = 10
 RETRAIN_EPOCHS = 5
 REPLAY_COUNT = 30000
 BATCH_SIZE = 128
