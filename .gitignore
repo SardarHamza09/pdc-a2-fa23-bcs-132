@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+train.txt
+test.txt
+.DS_Store
+.venv/
+kaggle_output/
